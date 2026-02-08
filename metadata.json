@@ -1,0 +1,8 @@
+
+{
+  "name": "Sutrangi - Quiet Luxury",
+  "description": "A high-end luxury fashion portal showcasing heritage craftsmanship, artisanal storytelling, and bespoke couture through a cinematic interface.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
